@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>NASA 宇宙画像</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      background-color: #000;
+      color: #fff;
+    }
+    img, iframe {
+      max-width: 90%;
+      height: auto;
+      margin-top: 20px;
+    }
+    .container {
+      max-width: 800px;
+      margin: auto;
+      padding: 20px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>NASA 今日の宇宙画像</h1>
+    <button onclick="getAPOD()">画像を取得</button>
+    <div id="apodDisplay"></div>
+  </div>
+  <script src="mission6-1.js"></script>
+</body>
+</html>
